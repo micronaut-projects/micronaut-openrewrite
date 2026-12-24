@@ -1,9 +1,14 @@
 [versions]
+guava = "33.7.2-jre"
+jackson = "2.21.10"
 micronaut = "5.2.2"
 micrometer = "1.16.7"
 rewrite-micronaut = "2.36.0"
 
 [libraries]
+guava = { module = 'com.google.guava:guava', version.ref = 'guava' }
+jackson-core = { module = 'com.fasterxml.jackson.core:jackson-core', version.ref = 'jackson' }
+jackson-databind = { module = 'com.fasterxml.jackson.core:jackson-databind', version.ref = 'jackson' }
 micronaut-core = { module = 'io.micronaut:micronaut-core-bom', version.ref = 'micronaut' }
 micronaut-rewrite = { module = 'org.openrewrite.recipe:rewrite-micronaut', version.ref = 'rewrite-micronaut' }
 micrometer-core = { module = 'io.micrometer:micrometer-core', version.ref = 'micrometer' }
